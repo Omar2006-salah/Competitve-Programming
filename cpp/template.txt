@@ -1,0 +1,35 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+// ============ TYPEDEFS & MACROS ============
+#define int long long
+#define all(x) x.begin(), x.end()
+#define ln "\n"
+#define fast               \
+    ios::sync_with_stdio(false); \
+    cin.tie(NULL);
+const int MOD = 1e9 + 7;
+const int inf = 1e18;
+const int dx[8] = {1, 0, -1, 0, 1, 1, -1, -1}, dy[8] = {0, 1, 0, -1, -1, 1, -1, 1};
+// ============ MAIN SOLUTION ============
+void solve()
+{
+
+}
+void read(){
+    freopen("Files/in.txt", "r", stdin);
+    freopen("Files/out.txt", "w", stdout);
+}
+signed main()
+{
+    fast;
+    //read();
+    int t = 1;
+    // cin >> t;
+    while (t--)
+    {
+        solve();
+    }
+
+    return 0;
+}
